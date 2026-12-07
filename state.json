@@ -5,9 +5,7 @@
   "seat_change_all": false,
   "health_off": false,
   "announced": "20261210",
-  "zero_slots": [
-    "id:1123759"
-  ],
+  "zero_slots": [],
   "slot_ids": {
     "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스 (더빙)|(RESERVE)5관 (69석)|12:20~14:08": "1123736",
     "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스 (더빙)|(RESERVE)5관 (69석)|14:30~16:18": "1123737",
@@ -71,8 +69,8 @@
   },
   "id_since": "2026-11-09 13:40",
   "id_anomalies": 1,
-  "ack_date": null,
-  "ack_count": 0,
+  "ack_date": "20261210",
+  "ack_count": 1,
   "trace_until": null,
-  "updated_at": "2026-12-07 11:24:34 KST"
+  "updated_at": "2026-12-07 11:40:10 KST"
 }
