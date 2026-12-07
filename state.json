@@ -4,7 +4,7 @@
   "seatwatch": true,
   "seat_change_all": false,
   "health_off": false,
-  "announced": null,
+  "announced": "20261210",
   "zero_slots": [],
   "slot_ids": {
     "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스 (더빙)|6관 (146석)|21:15~23:03": "1123748",
@@ -63,8 +63,8 @@
   },
   "id_since": "2026-11-09 13:40",
   "id_anomalies": 1,
-  "ack_date": null,
-  "ack_count": 0,
+  "ack_date": "20261210",
+  "ack_count": 1,
   "trace_until": null,
-  "updated_at": "2026-12-07 10:18:56 KST"
+  "updated_at": "2026-12-07 10:18:57 KST"
 }
