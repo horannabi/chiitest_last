@@ -3,7 +3,7 @@
   "run_id": "49009304711",
   "run_event": "schedule",
   "started": "2026-12-13 03:20:49",
-  "last_seen": "2026-12-13 04:59:41",
+  "last_seen": "2026-12-13 05:00:43",
   "checks": 0,
   "gap_at_start_sec": 13,
   "prev_run": "49002252970",
@@ -15,5 +15,5 @@
   "error_count": 0,
   "last_error": null,
   "stage": "텔레그램 명령",
-  "stage_idle_sec": 0
+  "stage_idle_sec": 7
 }
