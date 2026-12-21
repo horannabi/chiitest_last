@@ -1,19 +1,17 @@
 {
   "status": "running",
-  "run_id": "50875595533",
-  "run_event": "schedule",
-  "started": "2026-12-22 04:01:34",
-  "last_seen": "2026-12-22 06:01:47",
+  "run_id": "50898175303",
+  "run_event": "workflow_dispatch",
+  "started": "2026-12-22 06:02:02",
+  "last_seen": "2026-12-22 06:02:04",
   "checks": 0,
-  "gap_at_start_sec": 31,
-  "prev_run": "50872252451",
+  "gap_at_start_sec": 15,
+  "prev_run": "50875595533",
   "relay": {
-    "requested_at": "2026-12-22 06:01:34",
-    "ok": true,
-    "tries": 1
+    "requested_at": null,
+    "ok": null,
+    "tries": 0
   },
   "error_count": 0,
-  "last_error": null,
-  "stage": "텔레그램 명령",
-  "stage_idle_sec": 0
+  "last_error": null
 }
