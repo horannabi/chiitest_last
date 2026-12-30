@@ -1,12 +1,12 @@
 {
   "status": "running",
-  "run_id": "52658013605",
-  "run_event": "workflow_dispatch",
-  "started": "2026-12-30 10:52:34",
-  "last_seen": "2026-12-30 10:52:37",
+  "run_id": "52658187136",
+  "run_event": "schedule",
+  "started": "2026-12-30 10:53:36",
+  "last_seen": "2026-12-30 10:53:39",
   "checks": 0,
-  "gap_at_start_sec": 37,
-  "prev_run": "52640345063",
+  "gap_at_start_sec": 59,
+  "prev_run": "52658013605",
   "relay": {
     "requested_at": null,
     "ok": null,
