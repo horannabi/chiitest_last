@@ -3,8 +3,8 @@
   "run_id": "52734271353",
   "run_event": "schedule",
   "started": "2026-12-30 19:49:45",
-  "last_seen": "2026-12-30 21:31:14",
-  "checks": 559,
+  "last_seen": "2026-12-30 21:32:15",
+  "checks": 565,
   "gap_at_start_sec": 26,
   "prev_run": "52725631741",
   "relay": {
@@ -15,5 +15,5 @@
   "error_count": 0,
   "last_error": null,
   "stage": "다음 조회 대기",
-  "stage_idle_sec": 8
+  "stage_idle_sec": 6
 }
