@@ -1,19 +1,17 @@
 {
   "status": "running",
-  "run_id": "52880833418",
-  "run_event": "schedule",
-  "started": "2026-12-31 10:44:11",
-  "last_seen": "2026-12-31 12:43:26",
-  "checks": 670,
-  "gap_at_start_sec": 44,
-  "prev_run": "52878585640",
+  "run_id": "52896014080",
+  "run_event": "workflow_dispatch",
+  "started": "2026-12-31 12:44:40",
+  "last_seen": "2026-12-31 12:44:42",
+  "checks": 0,
+  "gap_at_start_sec": 74,
+  "prev_run": "52880833418",
   "relay": {
     "requested_at": null,
     "ok": null,
     "tries": 0
   },
   "error_count": 0,
-  "last_error": null,
-  "stage": "다음 조회 대기",
-  "stage_idle_sec": 6
+  "last_error": null
 }
