@@ -1,6 +1,6 @@
 {
-  "target_date": "20270107",
-  "tg_offset": 726552158,
+  "target_date": "20270109",
+  "tg_offset": 726552159,
   "seatwatch": true,
   "seat_change_all": false,
   "health_off": false,
@@ -68,5 +68,5 @@
   "ack_date": null,
   "ack_count": 0,
   "trace_until": null,
-  "updated_at": "2027-01-03 00:46:03 KST"
+  "updated_at": "2027-01-03 00:47:10 KST"
 }
